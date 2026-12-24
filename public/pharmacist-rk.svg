@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" fill="none">
+  <rect width="300" height="400" fill="#E6F1FC" />
+  <circle cx="150" cy="148" r="56" fill="#0B5FB5" fill-opacity="0.14" />
+  <circle cx="150" cy="136" r="34" fill="#0A2A57" fill-opacity="0.22" />
+  <path
+    d="M84 268C84 226.026 113.549 192 150 192C186.451 192 216 226.026 216 268V288H84V268Z"
+    fill="#0A2A57"
+    fill-opacity="0.18"
+  />
+  <rect x="96" y="316" width="108" height="36" rx="10" fill="#FFFFFF" stroke="#D2E0EF" />
+  <text
+    x="150"
+    y="339"
+    text-anchor="middle"
+    fill="#0A2A57"
+    font-family="system-ui, sans-serif"
+    font-size="14"
+    font-weight="600"
+  >
+    D.Pharma · RK
+  </text>
+</svg>
